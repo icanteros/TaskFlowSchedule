@@ -1,0 +1,290 @@
+/* TaskFlow Light Theme - Inspired by DSI-taskflow (Apple/Modern clean aesthetic) */
+* {
+    font-family: "SF Pro Display", "Inter", "Segoe UI", sans-serif;
+    color: #1D1D1F;
+}
+
+QWidget {
+    background-color: #FFFFFF;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 8px;
+    margin: 0px;
+}
+QScrollBar::handle:vertical {
+    background: #D1D1D6;
+    border-radius: 4px;
+    min-height: 20px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #C7C7CC;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+QScrollBar:horizontal {
+    border: none;
+    background: transparent;
+    height: 8px;
+    margin: 0px;
+}
+QScrollBar::handle:horizontal {
+    background: #D1D1D6;
+    border-radius: 4px;
+    min-width: 20px;
+}
+QScrollBar::handle:horizontal:hover {
+    background: #C7C7CC;
+}
+
+/* Sidebar */
+#Sidebar {
+    background-color: #F3F3F3;
+    border-right: 1px solid #E5E5E5;
+}
+
+#Sidebar QPushButton {
+    background-color: transparent;
+    text-align: left;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    margin: 2px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #48484A;
+}
+
+#Sidebar QPushButton:hover {
+    background-color: #E5E5E5;
+    color: #1D1D1F;
+}
+
+#Sidebar QPushButton:checked {
+    background-color: #FFFFFF;
+    color: #007AFF;
+    font-weight: 600;
+    /* In Qt, we can't easily do shadows on checked state without a container, 
+       but we can use a border or different bg */
+    border: 1px solid #E5E5E5;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D1D6;
+    border-radius: 8px;
+    padding: 6px 14px;
+    color: #1D1D1F;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #F2F2F7;
+}
+
+QPushButton:pressed {
+    background-color: #E5E5EA;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #007AFF;
+    color: #FFFFFF;
+    border: none;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 20px; /* Pill shape */
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #0062CC;
+}
+
+QPushButton#IconButton {
+    background-color: transparent;
+    border: 1px solid #E5E5E5;
+    padding: 6px;
+    border-radius: 20px; /* Circle */
+}
+
+QPushButton#IconButton:hover {
+    background-color: #F2F2F7;
+}
+
+/* Action Buttons in Cards */
+QPushButton#ActionRun, QPushButton#ActionEdit, QPushButton#ActionPause, QPushButton#ActionDelete {
+    background-color: #F2F2F7;
+    border: 1px solid #E5E5E5;
+    border-radius: 16px;
+}
+
+QPushButton#ActionRun:hover { background-color: #E8F5E9; border-color: #C8E6C9; }
+QPushButton#ActionEdit:hover { background-color: #E3F2FD; border-color: #BBDEFB; }
+QPushButton#ActionPause:hover { background-color: #FFF3E0; border-color: #FFE0B2; }
+QPushButton#ActionDelete:hover { background-color: #FFEBEE; border-color: #FFCDD2; }
+
+/* Inputs */
+QLineEdit, QComboBox, QSpinBox, QDateTimeEdit {
+    background-color: #F2F2F7;
+    border: 1px solid #E5E5E5;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #1D1D1F;
+    font-size: 13px;
+    selection-background-color: #007AFF;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDateTimeEdit:focus {
+    border: 1px solid #007AFF;
+    background-color: #FFFFFF;
+}
+
+/* Search Bar */
+#SearchBar {
+    background-color: #F2F2F7;
+    border: 1px solid #E5E5E5;
+    border-radius: 18px;
+    padding: 6px 16px;
+    font-size: 13px;
+}
+
+#SearchBar:focus {
+    border: 1px solid #007AFF;
+    background-color: #FFFFFF;
+}
+
+/* Cards */
+#TaskCard {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 16px;
+}
+
+#TaskCard:hover {
+    border-color: #D1D1D6;
+    /* shadow is handled via QGraphicsDropShadowEffect in Python usually */
+}
+
+#MetricCard {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 20px;
+}
+
+/* Badges */
+QLabel#BadgeActive {
+    background-color: #E8F5E9;
+    color: #2E7D32;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+QLabel#BadgeInactive {
+    background-color: #FFF3E0;
+    color: #EF6C00;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+QLabel#BadgeType {
+    background-color: #F2F2F7;
+    color: #8E8E93;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Labels */
+QLabel {
+    color: #1D1D1F;
+}
+
+QLabel#TitleLabel {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1D1D1F;
+    letter-spacing: -0.5px;
+}
+
+QLabel#SubtitleLabel {
+    font-size: 14px;
+    color: #8E8E93;
+}
+
+QLabel#CardTitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1D1D1F;
+}
+
+QLabel#MetricValue {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1D1D1F;
+}
+
+QLabel#MetricLabel {
+    font-size: 13px;
+    color: #8E8E93;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+QLabel#SmallText {
+    font-size: 12px;
+    color: #8E8E93;
+}
+
+/* TopBar */
+#TopBar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #F2F2F7;
+}
+
+/* Table overrides */
+QTableWidget {
+    background-color: transparent;
+    border: none;
+    gridline-color: #F2F2F7;
+}
+QHeaderView::section {
+    background-color: #FFFFFF;
+    color: #8E8E93;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #E5E5E5;
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+/* Dialog */
+QDialog {
+    background-color: #FFFFFF;
+}
+
+QCheckBox::indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 1px solid #D1D1D6;
+    background-color: #F2F2F7;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #007AFF;
+    border-color: #007AFF;
+    /* In a real app we'd use an image for the checkmark */
+}
